@@ -239,6 +239,7 @@ A Collection of LeetCode problems and my solutions.
 | [2235-add-two-integers](https://github.com/TalupulaVijay/Leetcode/tree/master/2235-add-two-integers) |
 | [2423-minimum-deletions-to-make-array-divisible](https://github.com/TalupulaVijay/Leetcode/tree/master/2423-minimum-deletions-to-make-array-divisible) |
 | [2427-number-of-common-factors](https://github.com/TalupulaVijay/Leetcode/tree/master/2427-number-of-common-factors) |
+| [2469-convert-the-temperature](https://github.com/TalupulaVijay/Leetcode/tree/master/2469-convert-the-temperature) |
 | [2481-strictly-palindromic-number](https://github.com/TalupulaVijay/Leetcode/tree/master/2481-strictly-palindromic-number) |
 | [2491-smallest-even-multiple](https://github.com/TalupulaVijay/Leetcode/tree/master/2491-smallest-even-multiple) |
 | [2523-closest-prime-numbers-in-range](https://github.com/TalupulaVijay/Leetcode/tree/master/2523-closest-prime-numbers-in-range) |
