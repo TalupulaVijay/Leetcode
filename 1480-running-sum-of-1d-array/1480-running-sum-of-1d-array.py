@@ -1,10 +1,10 @@
 class Solution:
     def runningSum(self, nums: list[int]) -> list[int]:
         l=[]
-        c=0
-        for i in range(len(nums)):
-            c+=nums[i]
-            l.append(c)
+        s=0
+        for i in nums:
+            s+=i
+            l.append(s)
         return l
 
 
