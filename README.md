@@ -91,6 +91,7 @@ A Collection of LeetCode problems and my solutions.
 | [0013-roman-to-integer](https://github.com/TalupulaVijay/Leetcode/tree/master/0013-roman-to-integer) |
 | [0160-intersection-of-two-linked-lists](https://github.com/TalupulaVijay/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/TalupulaVijay/Leetcode/tree/master/0169-majority-element) |
+| [0202-happy-number](https://github.com/TalupulaVijay/Leetcode/tree/master/0202-happy-number) |
 | [0205-isomorphic-strings](https://github.com/TalupulaVijay/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/TalupulaVijay/Leetcode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/TalupulaVijay/Leetcode/tree/master/0229-majority-element-ii) |
@@ -132,6 +133,7 @@ A Collection of LeetCode problems and my solutions.
 | [0125-valid-palindrome](https://github.com/TalupulaVijay/Leetcode/tree/master/0125-valid-palindrome) |
 | [0160-intersection-of-two-linked-lists](https://github.com/TalupulaVijay/Leetcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/TalupulaVijay/Leetcode/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/TalupulaVijay/Leetcode/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/TalupulaVijay/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/TalupulaVijay/Leetcode/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/TalupulaVijay/Leetcode/tree/master/0287-find-the-duplicate-number) |
@@ -211,6 +213,7 @@ A Collection of LeetCode problems and my solutions.
 | [0067-add-binary](https://github.com/TalupulaVijay/Leetcode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/TalupulaVijay/Leetcode/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/TalupulaVijay/Leetcode/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/TalupulaVijay/Leetcode/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/TalupulaVijay/Leetcode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/TalupulaVijay/Leetcode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/TalupulaVijay/Leetcode/tree/master/0258-add-digits) |
@@ -626,4 +629,8 @@ A Collection of LeetCode problems and my solutions.
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/TalupulaVijay/Leetcode/tree/master/0912-sort-an-array) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0202-happy-number](https://github.com/TalupulaVijay/Leetcode/tree/master/0202-happy-number) |
 <!---LeetCode Topics End-->
