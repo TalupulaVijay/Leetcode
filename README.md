@@ -95,6 +95,7 @@ A Collection of LeetCode problems and my solutions.
 | [0205-isomorphic-strings](https://github.com/TalupulaVijay/Leetcode/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/TalupulaVijay/Leetcode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/TalupulaVijay/Leetcode/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/TalupulaVijay/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/TalupulaVijay/Leetcode/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/TalupulaVijay/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/TalupulaVijay/Leetcode/tree/master/0383-ransom-note) |
@@ -164,6 +165,7 @@ A Collection of LeetCode problems and my solutions.
 | [0067-add-binary](https://github.com/TalupulaVijay/Leetcode/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/TalupulaVijay/Leetcode/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/TalupulaVijay/Leetcode/tree/master/0205-isomorphic-strings) |
+| [0242-valid-anagram](https://github.com/TalupulaVijay/Leetcode/tree/master/0242-valid-anagram) |
 | [0316-remove-duplicate-letters](https://github.com/TalupulaVijay/Leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0345-reverse-vowels-of-a-string](https://github.com/TalupulaVijay/Leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/TalupulaVijay/Leetcode/tree/master/0383-ransom-note) |
@@ -295,6 +297,7 @@ A Collection of LeetCode problems and my solutions.
 | [0215-kth-largest-element-in-an-array](https://github.com/TalupulaVijay/Leetcode/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/TalupulaVijay/Leetcode/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/TalupulaVijay/Leetcode/tree/master/0229-majority-element-ii) |
+| [0242-valid-anagram](https://github.com/TalupulaVijay/Leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/TalupulaVijay/Leetcode/tree/master/0268-missing-number) |
 | [0274-h-index](https://github.com/TalupulaVijay/Leetcode/tree/master/0274-h-index) |
 | [0347-top-k-frequent-elements](https://github.com/TalupulaVijay/Leetcode/tree/master/0347-top-k-frequent-elements) |
